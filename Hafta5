@@ -1,0 +1,42 @@
+--create database bakkal;
+--go
+use bakkal;
+go
+--create table urunler(
+--urun_id int primary key,
+--urun_adi varchar(40),
+--urun_stok_sayisi int,
+--urun_fiyati int)
+
+
+--create table calisan(
+--calisan_id int primary key,
+--calisan_maas int,
+--calisan_adi nchar,
+--calisan_yasi int)
+
+
+--create table musteri(
+--musteri_id int primary key,
+--musteri_adresi varchar(40),
+--musteri_borcu int,
+--musteri_telefon_no int,
+--musteri_adi varchar(40))
+
+--create table toptanci(
+--toptanci_id int primary key,
+--toptanci_alacak int,
+--toptanci_urun_fiyati int,
+--toptanci_adresi varchar(40),
+--toptanci_kargo varchar(40))
+
+insert into musteri(musteri_id,musteri_adi,musteri_adresi,musteri_telefon_no,musteri_borcu) values(1,'mert','istanbul',911,50)
+insert into calisan(calisan_id,calisan_maas,calisan_adi,calisan_yasi) values(2,40000,'mete',20)
+insert into urunler(urun_id,urun_adi,urun_stok_sayisi,urun_fiyati) values(3,'makarna',15,75)
+insert into toptanci(toptanci_id,toptanci_alacak,toptanci_urun_fiyati,toptanci_adresi,toptanci_kargo) values(5,1500,20,'kars','kmnkargo')
+
+
+
+
+
+
